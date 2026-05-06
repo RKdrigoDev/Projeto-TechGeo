@@ -1,9 +1,8 @@
-package br.techgeo.Cilindro;
+package br.techgeo.Forma;
 
-import br.techgeo.Forma.Forma;
 import br.techgeo.Ponto.Ponto;
 
-public class Cilindro extends Forma {
+public class Cilindro extends Forma implements Volume {
     private double raio;
     private double altura;
     private Ponto ponto;

@@ -1,8 +1,12 @@
 package br.techgeo.Main;
 
-import br.techgeo.Cilindro.Cilindro;
-import br.techgeo.Circulo.Circulo;
+import br.techgeo.Forma.Cilindro;
+import br.techgeo.Forma.Circulo;
+import br.techgeo.Forma.Forma;
+import br.techgeo.Forma.Volume;
 import br.techgeo.Ponto.Ponto;
+
+import java.util.ArrayList;
 
 public class Main {
     public static void main(String[] args) {
@@ -10,11 +14,33 @@ public class Main {
         //cilindro
         ponto=new Ponto(2,3);
         Cilindro cilindro=new Cilindro(2,8,ponto);
-        System.out.println("area= "+cilindro.calcularArea());
-        System.out.println("volume= "+cilindro.calcularVolume());
         //circulo
         ponto=new Ponto(-4,7);
         Circulo circulo = new Circulo(10,ponto);
-        System.out.println("area="+circulo.calcularArea());
+
+        ponto=new Ponto(2,4);
+        Circulo circulo2=new Circulo(6,ponto);
+
+        ponto=new Ponto(6,5);
+        Cilindro cilindro2=new Cilindro(8,8,ponto);
+
+        ArrayList<Forma> lista = new ArrayList<>();
+        lista.add(circulo);
+        lista.add(circulo2);
+        lista.add(cilindro);
+        lista.add(cilindro2);
+        for (Forma forma: lista){
+            System.out.println(forma+"\n");
+        }
+        for (Forma forma:lista){
+            System.out.println(forma.calcularArea());
+            System.out.println();
+        }
+        for (Forma forma: lista){
+            if(forma instanceof Volume){
+                System.out.println(((Volume) forma).calcularVolume());
+                System.out.println();
+            }
+        }
     }
 }

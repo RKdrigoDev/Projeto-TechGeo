@@ -1,5 +1,4 @@
-package br.techgeo.Circulo;
-import br.techgeo.Forma.Forma;
+package br.techgeo.Forma;
 import br.techgeo.Ponto.Ponto;
 
 public class Circulo extends Forma {

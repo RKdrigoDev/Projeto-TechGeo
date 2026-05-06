@@ -1,4 +1,6 @@
 package br.techgeo.Forma;
 
-public class Forma {
+public abstract class Forma {
+    public abstract double calcularArea();
+
 }
