@@ -1,7 +1,8 @@
 package br.techgeo.Circulo;
+import br.techgeo.Forma.Forma;
 import br.techgeo.Ponto.Ponto;
 
-public class Circulo {
+public class Circulo extends Forma {
     private double raio;
     private Ponto ponto;
 
@@ -33,7 +34,6 @@ public class Circulo {
 
     public String toString() {
         return "raio: "+raio+"\n"+
-                "area: "+calcularArea()+"\n"+
                 "ponto: "+ponto.toString();
 
     }
